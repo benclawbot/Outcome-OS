@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/project-house-hero.webp" alt="Outcome OS" width="100%" />
+  <img src="assets/project-house-ai-cover.webp" alt="Outcome OS" width="100%" />
 </p>
 
 # Outcome OS
